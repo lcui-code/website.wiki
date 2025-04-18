@@ -1,18 +1,18 @@
 
 ### **1. DOCKエリアの作業** 
 1. 荷物を受け取る。 
-2. 荷物に貼られた **Bidラベル（Batch ID Label）** と伝票の情報が一致するか確認。 
-3. 確認後、**SA（Shipping Attachment）** を開梱し、SAに貼られた **QTSラベル（Quality Tracking System Label）** を中身に貼り替える。 
-4. 荷物を **LDA（Logistics Distribution Area）作業エリア** に移動。 
+2. 荷物に貼られた **Bidラベル（Barcode Label）** と伝票の情報が一致するか確認。 
+3. 確認後、**SA** を開梱し、SAに貼られた **QTSラベル（Quality Tracking System Label）** を中身に貼り替える。 
+4. 荷物を **LDA（Layout Area）作業エリア** に移動。 
 
 ---
 
-#### **2. システム処理（MFT: Material Flow Tracking）** 
+#### **2. システム処理MFT** 
 **LDA入庫手順** 
 1. システムで **「Receive Materials」** をダブルクリックで開く。 
 2. 荷物を入れる **ロケーションバーコード（Location Barcode）** をスキャン。 
 3. スキャナーアイコンが緑色になっているか確認。 
-4. 荷物の **Bidラベル（Batch ID Label）** をスキャン。 
+4. 荷物の **Bidラベル（Barcode Label）** をスキャン。 
 5. **「Receive」QRコード** をスキャン。 
 6. LDAへの入庫完了。 
 
@@ -109,8 +109,8 @@
 --- 
 **注意事項** 
 - **カタカナ語の英語変換例**： 
-- Bid → Batch ID 
+- Bid → Barcode ID 
 - QTS → Quality Tracking System 
 - RETM → Return Material 
-- LDA → Logistics Distribution Area 
+- LDA → Layout Area
 - Fab → Fabrication Area 
